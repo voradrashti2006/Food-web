@@ -1,0 +1,34 @@
+header = https://indiarestaurant.co.in/
+
+about = https://saffronrestaurant.co.in/
+
+Our Favourites = https://saffronrestaurant.co.in/
+  
+Our Food Gallery = https://aryabhavan.in/
+
+Frequently Asked Questions = https://swagath.in/
+
+Email = https://aryabhavan.in/
+
+fotter = https://aryabhavan.in/
+
+
+1=https://t4.ftcdn.net/jpg/02/12/69/59/360_F_212695921_GaiXzq0hWQHwAtNzTNkEu7HYKpBfcgmj.jpg
+
+2=https://sukhis.com/app/uploads/2020/01/Dosa.jpg
+
+3=https://www.thespruceeats.com/thmb/sRv7c51X14pJ6AbZZ1WfsLvOHkc=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/idli-56a510b63df78cf772862c34.jpg
+
+4=https://www.axisbank.com/images/default-source/progress-with-us_new/idli.jpg
+
+5=https://www.cookwithmanali.com/wp-content/uploads/2020/05/Masala-Dosa-500x375.jpg
+
+6=https://static.toiimg.com/thumb/imgsize-189311,msid-79034915/79034915.jpg?width=500&resizemode=4
+
+7=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSclZGOWe7CuguMVsGIT0hze_5pcfARDEue6w&s
+
+8=https://lh3.googleusercontent.com/K0ZlbEVjQFz5lVoc0GGTXLSL3iojh6U-j3P-GT_oh92ik6lUqJSzUGWt-R0IjYBVO_K5OTEoeB9JmSpB-Swho7ZhV97N=w250-rw
+
+9=https://www.mistay.in/travel-blog/content/images/2020/07/cover-1-13.jpg
+
+
