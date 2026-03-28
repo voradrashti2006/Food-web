@@ -31,7 +31,7 @@ function OffcanvasExample({children}) {
               <Offcanvas.Body>
                 <Nav className="justify-content-end flex-grow-1 pe-3">
                   {/* <Nav.Link href="#action1" >Home</Nav.Link> */}
-                  <Link to="/home">Home</Link>
+                  <Link to="/">Home</Link>
                   {/* <Nav.Link href="#action2" >About Us</Nav.Link> */}
                   <Link to="/About">About</Link>
                   {/* <Nav.Link href="#action2" >Menu</Nav.Link> */}

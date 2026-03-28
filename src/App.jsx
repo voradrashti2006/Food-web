@@ -39,10 +39,9 @@ function App() {
           <Route exact path="/"><Resipi /></Route> 
           <Route path="/About"><About /></Route>
           <Route path="/Menu"><Menu /></Route>
-          <Route path="/Home"><Home /></Route> 
           <Route path="/Gallery"><Gallery /></Route>
           <Route path="/Contact"><Contact /></Route> 
-         <Route path="/Fotter"><Fotter /></Route> 
+         {/* <Route path="/Fotter"><Fotter /></Route>  */}
          </Switch> 
           <Fotter></Fotter>
       </Router> 
