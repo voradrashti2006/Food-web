@@ -1,0 +1,180 @@
+/* DESKTOP VIEW */
+@media (min-width: 992px) {
+  .nav-links a {
+    display: inline-block;
+    margin: 0 15px;
+  }
+}
+
+/* MOBILE VIEW */
+@media (max-width: 991px) {
+  .nav-links {
+    text-align: center;
+  }
+
+  .buttoncolor {
+    width: 100%;
+  }
+}
+/* ============================================= */
+@media (max-width: 1024px) {
+.carousel-caption {
+    top: 20% !important;
+}
+    .carousel-caption h2 {
+        font-size: 31px;
+    }
+}
+@media (max-width: 768px) {
+    /* .image {
+        height: 400px !important;
+    } */
+.carousel-caption {
+    top: 25% !important;
+}
+
+  .image {
+    height: 82vh !important;
+  }
+
+  .carousel-caption h2 {
+    font-size: 28px;
+  }
+
+  .carousel-caption {
+    top: 30%;
+  }
+}
+/* TABLET */
+@media (max-width: 992px) {
+  .carousel-caption h2 {
+    font-size: 31 px;
+  }
+
+  .carousel-caption .button,
+  .carousel-caption .btn {
+    padding: 10px 25px;
+    font-size: 16px;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 576px) {
+  .image {
+    height: 80vh !important;
+  }
+
+  .carousel-caption h2 {
+    font-size: 22px;
+    line-height: 1.4;
+  }
+
+  .carousel-caption {
+    width: 95%;
+  }
+
+  .carousel-caption .button,
+  .carousel-caption .btn {
+    padding: 8px 18px;
+    font-size: 14px;
+  }
+}
+@media (max-width: 426px) {
+.carousel-control-prev {
+    /* left: -30px !important; */
+    display: none;
+}
+.carousel-inner {
+    width: 111% !important;
+}
+  .image {
+    height: 80vh !important;  
+  }
+
+  .carousel-caption {
+    top: 25% !important;
+    left: 2% !important;
+    right: 10%;
+  }
+
+  .carousel-caption h2 {
+    font-size: 18px;   /* text nano karo */
+    line-height: 1.4;
+    margin-bottom: 10px;
+  }
+
+  .carousel-caption .button,
+  .carousel-caption .btn {
+    padding: 8px 20px;
+    font-size: 14px;
+  }
+
+  /* arrows hide kari devana mobile ma */
+  .carousel-control-prev,
+  .carousel-control-next {
+    display: none !important;
+  }
+}
+@media (max-width: 376px) {
+.carousel-inner {
+    width: 125% !important;
+}
+  .image {
+    width: 100% !important;
+    height: 100vh !important;   /* full screen height */
+    object-fit: cover !important;          /* full fill without distortion */
+  }
+
+  .carousel,
+  .carousel-inner,
+  .carousel-item {
+    width: 100%;
+    height: 100vh;
+  }
+
+  .carousel-caption {
+    top: 30%;
+    left: 5%;
+    right: 5%;
+  }
+
+  .carousel-caption h2 {
+    font-size: 16px;
+    line-height: 1.3;
+  }
+
+  .carousel-caption .button,
+  .carousel-caption .btn {
+    font-size: 13px;
+    padding: 7px 16px;
+  }
+
+  /* arrows hide */
+  .carousel-control-prev,
+  .carousel-control-next {
+    display: none;
+  }
+}
+@media (max-width: 320px) {
+  .carousel-inner {
+        width: 144% !important;
+    }
+.carousel-indicators {
+    margin-right: -5% !important;
+    margin-left: 35% !important;
+}
+
+  .carousel,
+  .carousel-inner,
+  .carousel-item {
+    height: 90vh;
+  }
+}
+@media (max-width: 376px) {
+.carousel-inner {
+    width: 146% !important;
+}
+}
+/* =================About-start=================== */
+
+

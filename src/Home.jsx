@@ -5,9 +5,14 @@ import Three from "./img/Three.jpg";
 import Four from "./img/Four.jpg";
 import Five from "./img/Five.jpg";
 import Header from './Header';
-
+import Slider from "react-slick";
 
 function Home() {
+    const settings = {
+    autoplay: true,
+    speed: 2000,
+    autoplaySpeed: 2000,
+  };
   return (
     <>
      

@@ -1,11 +1,15 @@
+body {
+  padding-top: 80px; 
+}
+/* ============Header-Start=============== */
+
 .buttoncolor {
   color: #fff !important;
   background-color: #d3a971 !important;
   border: 2px solid #d3a971 !important;
   padding: 8px 15px !important;
-  font-size: 19px !important;
+  font-size: 18px !important;
   font-weight: 600 !important;
-  margin-right: 20px;
   margin-left: 17px;
 }
 
@@ -16,24 +20,26 @@
 
 .title {
   color: #212529 !important;
-  font-size: 35px !important;
+  font-size: 32px !important;
   font-weight: 600;
 }
 
-a {
+.nav-links a {
   color: #212529 !important;
-  font-size: 18px !important;
+  font-size: 17px !important;
   font-weight: 500 !important;
-  margin-top: 10px;
-  margin-left: 22px !important;
+  margin-top: 10px !important;
+  display: block;
   text-decoration: none !important;
 }
 
-a:hover {
+.nav-links a:hover {
   color: #d3a971 !important;
 }
 
-/* =========================== */
+/* ============Header-end=============== */
+/* ============Hero-start=============== */
+
 h1 {
   text-align: center;
   margin: 45px 20px 45px 20px !important;
@@ -48,13 +54,26 @@ h1 span {
 
 .image {
   width: 100% !important;
-  height: 790px !important;
+  height: 88vh !important;  
+  object-fit: cover;         
 }
 
 .carousel-inner {
   margin-top: -12px;
 }
+.carousel-item {
+  position: relative;
+}
 
+.carousel-item::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.4);
+}
 .carousel-caption {
   position: absolute;
   right: 15%;
@@ -105,13 +124,14 @@ h1 span {
   color: #fff;
   margin-bottom: 20px;
 }
-
+/* ============Hero-end=============== */
+/* ================About-start=============== */
 .myClass {
   width: 100%;
-  height: 500px;
+  /* height: 500px; */
   display: flex;
-  padding-left: 45px;
-  padding-right: 45px;
+    align-items: center;
+  padding: 0 45px;
   position: absolute;
   margin-bottom: 20px !important;
 }
@@ -124,9 +144,9 @@ h1 span {
   position: relative;
   background-color: #f4f4f4;
   margin-right: -75px;
+    z-index: 2;
   padding: 50px 90px 55px 90px;
 }
-
 .myFirst1 p {
   font-family: "Asap", sans-serif;
   color: #585858;
@@ -214,14 +234,14 @@ h1 span {
 }
 
 .our h1 {
-  margin: 80px 20px 40px 20px !important;
+  margin: 40px 20px 40px 20px !important;
   color: #d3a971;
   font-weight: bold;
   font-family: Asap, sans-serif;
   font-size: 40px;
 }
 
-/* ============================ */
+/* ============about-end================ */
 .cardimage {
   margin-left: 10px !important;
   margin-bottom: 50px !important;

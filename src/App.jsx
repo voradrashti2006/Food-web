@@ -18,6 +18,7 @@ import Gallery from "./Gallery.jsx";
 import Contact from "./Contact.jsx";
 import Fotter from "./Fotter.jsx";
 import Resipi from './Resipi.jsx';
+import "./Respon.css";
 
 import React from "react";
 import {
